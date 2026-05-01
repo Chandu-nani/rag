@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 RAG — Open Source AI Knowledge Base
+# RAG — Open Source AI Knowledge Base
 
 **A fully open-source Retrieval-Augmented Generation pipeline built inside n8n, running in Docker.**  
 Drop files into Google Drive → they get chunked, embedded, and made instantly queryable via chat.
@@ -15,21 +15,21 @@ Drop files into Google Drive → they get chunked, embedded, and made instantly 
 
 ---
 
-## ✨ What This Does
+##  What This Does
 
 | Capability | Detail |
 |---|---|
-| 📂 **Auto-ingestion** | Watches a Google Drive folder — new or updated files are processed automatically |
-| 📄 **Multi-format** | PDF, Google Docs, Excel (`.xlsx`), CSV, plain text |
-| 🧩 **Smart chunking** | Rule-based paragraph chunking + Gemini LLM for document-level summaries |
-| 🔍 **Semantic search** | pgvector cosine similarity + Cohere reranker for precision |
-| 💬 **Chat interface** | Public webhook chat with persistent memory (Postgres-backed) |
-| 📊 **SQL over tables** | CSV/Excel files are stored row-by-row so the agent can run live SQL queries |
-| 🔄 **Rate-limit safe** | Batches 5 chunks at a time with 15s delay to stay within Gemini free tier |
+| **Auto-ingestion** | Watches a Google Drive folder — new or updated files are processed automatically |
+| **Multi-format** | PDF, Google Docs, Excel (`.xlsx`), CSV, plain text |
+| **Smart chunking** | Rule-based paragraph chunking + Gemini LLM for document-level summaries |
+| **Semantic search** | pgvector cosine similarity + Cohere reranker for precision |
+| **Chat interface** | Public webhook chat with persistent memory (Postgres-backed) |
+| **SQL over tables** | CSV/Excel files are stored row-by-row so the agent can run live SQL queries |
+| **Rate-limit safe** | Batches 5 chunks at a time with 15s delay to stay within Gemini free tier |
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 Google Drive
@@ -100,7 +100,7 @@ rag/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Prerequisites
 
@@ -239,5 +239,5 @@ MIT — free to use, modify, and distribute.
 ---
 
 <div align="center">
-Built with ❤️ using <a href="https://n8n.io">n8n</a> · <a href="https://groq.com">Groq</a> · <a href="https://ai.google.dev">Google Gemini</a> · <a href="https://github.com/pgvector/pgvector">pgvector</a>
+Built with ❤️ using <a href="https://n8n.io">n8n</a>
 </div>
