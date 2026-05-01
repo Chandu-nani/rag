@@ -1,0 +1,21 @@
+# Environment / credentials (never commit these)
+.env
+.env.*
+secrets.json
+*credentials*.json
+
+# n8n local data
+.n8n/
+n8n-data/
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
